@@ -7,3 +7,5 @@
 ![Arizona Mine Helper — витрина / showcase](preview.png)
 
 [Скачать витрину / Download the showcase](https://github.com/Plauz0/Arizona-Mine-Helper/releases/tag/showcase-2026-12-24)
+
+[Видео на YouTube / Gameplay on YouTube](https://youtu.be/PuIqR1di-S0)
